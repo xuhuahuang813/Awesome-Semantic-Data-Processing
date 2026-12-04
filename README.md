@@ -206,7 +206,7 @@ A curated list of research papers on LLM-powered semantic data processing: syste
 
 - [TAG - Text2SQL is Not Enough: Unifying AI and Databases with TAG](https://www.vldb.org/cidrdb/2025/text2sql-is-not-enough-unifying-ai-and-databases-with-tag.html)（CIDR 2025；提出 TAG 范式与 TAG-Bench）
 - [SWAN - Hybrid Querying Over Relational Databases and Large Language Models](https://www.vldb.org/cidrdb/2025/hybrid-querying-over-relational-databases-and-large-language-models.html)（CIDR 2025；混合查询基准）
-- [HyQBench - Automating End-to-End Hybrid Query Processing: Benchmark, Solution, and Insights](https://dl.acm.org/doi/epdf/10.1145/3770855.3817487)（SIGKDD 2026）
+- [HyQBench - Automating End-to-End Hybrid Query Processing: Benchmark, Solution, and Insights](https://dl.acm.org/doi/epdf/10.1145/3770855.3817487)（SIGKDD 2026；CCF-A） [Code](https://github.com/XMUDM/HyQBench) [PDF](https://xmudm.github.io/files/Li26HQBench.pdf)
 - [FDABench - FDABench: A Benchmark for Data Agents on Analytical Queries over Heterogeneous Data](https://fdabench.github.io/)（KDD 2026）
 
 <a name="streaming"></a>
